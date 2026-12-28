@@ -1,0 +1,15 @@
+# Sonic AI demo media
+
+Illustrative photos and art under the Unsplash license.
+
+- Christian Boragine https://unsplash.com/photos/abstract-metallic-rings-with-glowing-orb-inside-4FGm3jtvUnI
+- Mavis Hopper https://unsplash.com/photos/iridescent-sphere-above-metallic-liquid-ripples-8Um6X9Zg8AA
+- Ubaid E. Alyafizi https://unsplash.com/photos/transparent-spheres-on-purple-background-Gh6l07ydq40
+- Pawel Czerwinski https://unsplash.com/photos/a-purple-liquid-swirl-on-a-black-background-FD5iSCbpuj4
+- Tim Mossholder https://unsplash.com/photos/a-man-wearing-headphones-sitting-in-front-of-a-microphone-eoNL6y4C2JQ
+- Jakub Żerdzicki https://unsplash.com/photos/hands-holding-smartphone-showing-stock-market-data-sqok1QIK1mw
+- TabTrader.com https://unsplash.com/photos/a-person-holding-a-cell-phone-in-front-of-a-laptop-q7hV_tY4n6E
+
+Stock footage edited for this demo from Mixkit Free video clips 47016, 45708, 47792, 9607, 45662, 45707 and 47214. See https://mixkit.co/license/#videoFree
+
+Typography by Fontshare (Chillax) and Google Fonts (Outfit). Icons from Lucide 0.468.0.
